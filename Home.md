@@ -1,2 +1,2 @@
-# Ditto Assistant
+# Overview
 - The following documents are guides for maintaining Ditto! Thank you for your contribution.
